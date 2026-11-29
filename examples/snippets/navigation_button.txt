@@ -1,0 +1,12 @@
+## screens.rpy 의 screen navigation() 안, "시작하기" 버튼 바로 아래에 넣으세요.
+## DLC 파일이 설치된 경우에만 버튼이 보입니다.
+
+        if main_menu:
+
+            textbutton _("Start") action Start()
+
+            if steamkit.dlc_present("side") and renpy.has_screen("side_menu"):
+                textbutton _("Side Story") action ShowMenu("side_menu")
+
+## 참고: 버튼이 하나 늘면 메인 메뉴 아래쪽 정렬일 때 버튼 묶음이 위로 올라갑니다.
+## 제목 밑에 버전 글자 등을 두었다면 겹치지 않는지 꼭 확인하세요.

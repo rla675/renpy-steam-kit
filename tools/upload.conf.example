@@ -1,0 +1,23 @@
+# renpy-steam-kit 업로드 설정
+# 이 파일을 upload.conf 로 복사해서 값을 채우세요. (upload.conf 는 깃에 올리지 마세요)
+# 경로는 이 설정 파일이 있는 폴더 기준 상대경로 또는 절대경로.
+
+# 스팀 본편 앱 ID
+APP_ID=1234560
+
+# 라이브로 걸 브랜치. default(기본 브랜치)는 막혀 있습니다. 웹에서 직접 반영하세요.
+BRANCH=beta
+
+# 빌드 설명 (Steamworks 빌드 목록에 보임)
+DESC=v1.0.0
+
+# 실행 파일 이름 (확장자 없이). 맨 위에 MyGame.exe / MyGame.sh 가 있는지 검사합니다.
+EXE=MyGame
+
+# 디포: DEPOT=<디포ID>:<zip 또는 폴더>
+# 첫 번째 줄은 본편, 그 다음은 DLC. DLC는 DLC 앱 ID가 곧 디포 ID인 경우가 많습니다.
+DEPOT=1234561:../dist/MyGame-1.0.0-pc.zip
+DEPOT=1234570:../dist/MyGame_DLC.zip
+
+# 스팀 로그인 이름 (비워 두면 실행할 때 물어봄). 비밀번호는 절대 여기에 쓰지 마세요.
+STEAM_USER=
